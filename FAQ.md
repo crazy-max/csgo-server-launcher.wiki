@@ -1,3 +1,7 @@
+### Create multiple instances
+
+If you are not using the Docker image, you can create several CSGO Server Launcher instances by following [this thread](https://github.com/crazy-max/csgo-server-launcher/issues/22)
+
 ### cannot create directory "/var/steamcmd"
 
 You've got the following message when you try to install or update steam :
@@ -40,7 +44,3 @@ Install `curl` for i386 architecture :
 $ dpkg --add-architecture i386
 $ apt-get install -y curl:i386
 ```
-
-### Create multiple instances
-
-Take a look at #22
