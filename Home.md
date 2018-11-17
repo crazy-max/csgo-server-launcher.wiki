@@ -1,1 +1,6 @@
-Welcome to the csgo-server-launcher wiki!
+* [[Requirements]]
+* [[Installation]]
+* [[Configuration]]
+* [[Usage]]
+* [[AutoUpdate]]
+* [[FAQ]]
