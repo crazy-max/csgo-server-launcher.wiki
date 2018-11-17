@@ -83,6 +83,11 @@ Example: `UPDATE_EMAIL="foo@bar.com"`
 Number of retries in case of failure of the update.<br />
 Example: `UPDATE_RETRY=3`
 
+#### CLEAR_DOWNLOAD_CACHE
+
+Set to `1` to remove download cache after an update.<br />
+Example: `CLEAR_DOWNLOAD_CACHE=1`
+
 #### API_AUTHORIZATION_KEY
 
 To download maps from the workshop, your server needs access to the steam web api. Leave empty if the `webapi_authkey.txt` file exists. Otherwise, to allow this you'll need an authorization key which you can generate : http://steamcommunity.com/dev/apikey<br />
