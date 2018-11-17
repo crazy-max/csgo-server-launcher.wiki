@@ -40,3 +40,7 @@ Install `curl` for i386 architecture :
 $ dpkg --add-architecture i386
 $ apt-get install -y curl:i386
 ```
+
+### Create multiple instances
+
+Take a look at #22
