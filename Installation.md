@@ -9,9 +9,9 @@ For usage and info, check the README in the [docker](https://github.com/crazy-ma
 
 ## Install script
 
-An installation script called `install.sh` is available to perform the commands listed in the [Manual installation](#manual) section.
+A script is available to perform an installation with a single command :
 
-```console
+```
 $ sudo curl -sSLk https://github.com/crazy-max/csgo-server-launcher/releases/download/v1.13.2/install.sh | bash
 ```
 
@@ -43,9 +43,9 @@ Then type:
 
 ## Manual
 
-As root or sudoer :
+Or you can install it manually as root or sudoer :
 
-```console
+```
 $ dpkg --add-architecture i386
 $ apt-get update
 $ apt-get install -y -q libc6-i386 lib32stdc++6 lib32gcc1 lib32ncurses5 lib32z1 curl gdb screen tar wget
@@ -58,8 +58,15 @@ $ curl -sSLk https://github.com/crazy-max/csgo-server-launcher/releases/download
 
 And you have to create the dedicated user `steam` and the steamcmd directory :
 
-```console
+```
 $ useradd -m steam
 $ mkdir -p /var/steamcmd
 $ chown -R steam. /var/steamcmd/
+```
+
+After that you can install and start csgo :
+
+```
+$ /etc/init.d/csgo-server-launcher create
+$ /etc/init.d/csgo-server-launcher start
 ```
